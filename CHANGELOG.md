@@ -6,6 +6,11 @@ die Versionierung an [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Sicherheit
+- Testumgebung auf MantisBT 2.29.0 und PHP 8.4.29 angehoben, Empfehlung in README
+  und SECURITY.md auf MantisBT 2.29.0 oder neuer. Der ursprüngliche Fix für
+  CVE-2026-47156 war unvollständig, auch 2.28.4 ist noch betroffen.
+
 ### Geändert
 - CI-Testmatrix läuft jetzt auf PHP 8.3, 8.4 und 8.5; PHP 8.2 (Security-EOL
   2026-12-31) wird nicht mehr getestet. Die dokumentierte Mindestversion
